@@ -1,3 +1,5 @@
+> **No longer maintained (December 2026).** This repository is archived and read-only. The code still works as a reference and can be forked under the MIT license, but it receives no updates, dependency bumps or security fixes.
+
 # Pika — a personal WhatsApp assistant
 
 [![Tests](https://github.com/marikbrest/pika-personal-whatsapp-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/marikbrest/pika-personal-whatsapp-bot/actions/workflows/tests.yml)
